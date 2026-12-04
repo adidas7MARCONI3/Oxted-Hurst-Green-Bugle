@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-03T05:57:19.542046+00:00",
+  "collected_at": "2026-12-04T06:37:40.809274+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -30,6 +30,22 @@
       "data": {
         "reference": "2026/1424",
         "address": "Beresford Court, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0SL",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "82bc581c79d5",
+      "title": "2026/1493: Skerryvore, Uvedale Road, Limpsfield, Oxted, Surrey, RH8 0EN",
+      "description": "Erection of a single storey side and rear extension with a green roof and new terraced landscaping, replacement of existing windows, and removal of chimney stack",
+      "date": "2027-01-21",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1493",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1493",
+        "address": "Skerryvore, Uvedale Road, Limpsfield, Oxted, Surrey, RH8 0EN",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -78,6 +94,22 @@
       "data": {
         "reference": "2025/342/Cond2",
         "address": "Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "97bc240dbb2f",
+      "title": "2026/1490: 13 Pollards Oak Crescent, Hurst Green, Oxted, Surrey, RH8 0JQ",
+      "description": "Erection of single storey rear and side extensions, and two rear dormers in association with conversion of loft to habitable accommodation",
+      "date": "2027-01-15",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1490",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1490",
+        "address": "13 Pollards Oak Crescent, Hurst Green, Oxted, Surrey, RH8 0JQ",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -147,22 +179,6 @@
       }
     },
     {
-      "id": "6052bacae5e2",
-      "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
-      "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1459/TPO",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1459/TPO",
-        "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
       "id": "9a045089f2fb",
       "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
       "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
@@ -174,6 +190,22 @@
       "data": {
         "reference": "2026/1457/TCA",
         "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "6052bacae5e2",
+      "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
+      "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
+      "date": "2027-01-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1459/TPO",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1459/TPO",
+        "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -366,38 +398,6 @@
       "data": {
         "reference": "2026/1408/TPO",
         "address": "25 Lankester Square, Oxted, Surrey, RH8 0LJ",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "ddd95f1087f0",
-      "title": "2026/320/Cond1: 19 Westlands Way, Oxted, Surrey, RH8 0NB",
-      "description": "Details pursuant to Condition 4 (Hard and soft landscaping), 5 (PV Panels), 8 (Ev Charging), 9 (Refuse and cycle stores) and 10 (Ecological enhancement plan) of planning permission ref: 2026/320 dated 08/07/2026 (Single storey rear extension to existing dwelling, erection of two storey side extension to create additional dwelling, associated access, parking and landscaping)",
-      "date": "2026-12-28",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/320/Cond1",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/320/Cond1",
-        "address": "19 Westlands Way, Oxted, Surrey, RH8 0NB",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "0c9e1447a310",
-      "title": "2026/1365: 91 Home Park, Hurst Green, Oxted, Surrey, RH8 0JT",
-      "description": "Dropped kerb Lawful Development Certificate (proposed)",
-      "date": "2026-12-28",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1365",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1365",
-        "address": "91 Home Park, Hurst Green, Oxted, Surrey, RH8 0JT",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
