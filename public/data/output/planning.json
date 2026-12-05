@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-04T06:37:40.809274+00:00",
+  "collected_at": "2026-12-05T14:57:23.864380+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -30,6 +30,22 @@
       "data": {
         "reference": "2026/1424",
         "address": "Beresford Court, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0SL",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "4a9a6cebe27b",
+      "title": "2025/342/Cond4: Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
+      "description": "Details pursuant to Condition 3 (Construction Method Statement) and 6 (Implementation arrangements) of planning permission ref: 2025/342 dated 08/06/2026 (Demolition of the existing public house (Sui Generis) and erection of two three-bedroom and two four-bedroom dwellings (Use Class C3) forming access off Tandridge Lane, with associated parking and hard and soft landscaping)",
+      "date": "2027-01-28",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2025/342/Cond4",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2025/342/Cond4",
+        "address": "Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -382,22 +398,6 @@
       "data": {
         "reference": "2026/1321",
         "address": "Flat 6, Green Hedges, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0EE",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "f71209c45d8f",
-      "title": "2026/1408/TPO: 25 Lankester Square, Oxted, Surrey, RH8 0LJ",
-      "description": "T1) Indian Bean - Crown reduced by 2.5m to a residual height of 8m and overall spread of 8m. Deadwood >6cm dia removed. To reduce risk of failure of over extended limbs and maintain suitable size for location.",
-      "date": "2026-12-29",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1408/TPO",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1408/TPO",
-        "address": "25 Lankester Square, Oxted, Surrey, RH8 0LJ",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
