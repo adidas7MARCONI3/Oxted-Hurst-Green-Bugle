@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-06T14:56:06.209192+00:00",
+  "collected_at": "2026-12-07T17:58:21.853979+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -195,22 +195,6 @@
       }
     },
     {
-      "id": "9a045089f2fb",
-      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1457/TCA",
-        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
       "id": "6052bacae5e2",
       "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
       "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
@@ -222,6 +206,22 @@
       "data": {
         "reference": "2026/1459/TPO",
         "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "9a045089f2fb",
+      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
+      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
+      "date": "2027-01-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1457/TCA",
+        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -286,6 +286,22 @@
       "data": {
         "reference": "2026/1320",
         "address": "7 Tanhouse Road, Oxted, Surrey, RH8 9PE",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "5902c2d03b5a",
+      "title": "2026/1311/TPO: 6 Greenhurst Lane, Hurst Green, Oxted, Surrey, RH8 0LB",
+      "description": "T1 - Horse Chestnut - To crown lift mature TPOed horse Chestnut located in the front garden to give 4.0m height from ground level. This would be achieved by secondary lifting, meaning we would remove smaller secondary branches rather than branches growing directly from the main stem with a maximum cut diameter of 50mm. This will allow more light into the property whilst maintaining the tree asthet",
+      "date": "2027-01-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1311/TPO",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1311/TPO",
+        "address": "6 Greenhurst Lane, Hurst Green, Oxted, Surrey, RH8 0LB",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -382,22 +398,6 @@
       "data": {
         "reference": "2026/1158",
         "address": "Ivan Cottage, West Hill, Oxted, Surrey, RH8 9JD",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "5c60fc6495e7",
-      "title": "2026/1321: Flat 6, Green Hedges, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0EE",
-      "description": "Replacement of window with new french doors and erection of glass balustrade at an overall height of 1.1m to top of existing parapet wall on rear elevation and 1.8m high privacy screen to side elevation, to existing flat roof on first floor rear elevation to form balcony to flat 6",
-      "date": "2026-12-31",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1321",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1321",
-        "address": "Flat 6, Green Hedges, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0EE",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
