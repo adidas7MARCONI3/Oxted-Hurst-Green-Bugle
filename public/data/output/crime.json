@@ -1,12 +1,12 @@
 {
   "source": "crime",
-  "collected_at": "2026-12-07T17:57:31.783236+00:00",
+  "collected_at": "2026-12-08T17:28:37.827052+00:00",
   "items": [
     {
-      "id": "137637521",
-      "title": "Anti Social Behaviour \u2013 On Or Near Oxted",
-      "description": "Anti Social Behaviour reported on On Or Near Oxted. Status: under investigation.",
-      "date": "2026-09",
+      "id": "138007362",
+      "title": "Anti Social Behaviour \u2013 On Or Near Tanhouse Road",
+      "description": "Anti Social Behaviour reported on On Or Near Tanhouse Road. Status: under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
@@ -15,26 +15,26 @@
         "category": "anti-social-behaviour",
         "location_type": "Force",
         "location": {
-          "latitude": "51.257902",
+          "latitude": "51.244192",
           "street": {
-            "id": 2013164,
-            "name": "On or near Oxted"
+            "id": 2013120,
+            "name": "On or near Tanhouse Road"
           },
-          "longitude": "-0.004576"
+          "longitude": "-0.007476"
         },
         "context": "",
         "outcome_status": null,
         "persistent_id": "",
-        "id": 137637521,
+        "id": 138007362,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137638442",
-      "title": "Anti Social Behaviour \u2013 On Or Near Parking Area",
-      "description": "Anti Social Behaviour reported on On Or Near Parking Area. Status: under investigation.",
-      "date": "2026-09",
+      "id": "138009572",
+      "title": "Anti Social Behaviour \u2013 On Or Near Oakshaw",
+      "description": "Anti Social Behaviour reported on On Or Near Oakshaw. Status: under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
@@ -43,390 +43,26 @@
         "category": "anti-social-behaviour",
         "location_type": "Force",
         "location": {
-          "latitude": "51.256990",
+          "latitude": "51.265739",
           "street": {
-            "id": 2013174,
-            "name": "On or near Parking Area"
+            "id": 2013094,
+            "name": "On or near Oakshaw"
           },
-          "longitude": "-0.002222"
+          "longitude": "-0.012221"
         },
         "context": "",
         "outcome_status": null,
         "persistent_id": "",
-        "id": 137638442,
+        "id": 138009572,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137640572",
-      "title": "Anti Social Behaviour \u2013 On Or Near Parking Area",
-      "description": "Anti Social Behaviour reported on On Or Near Parking Area. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.244357",
-          "street": {
-            "id": 2013226,
-            "name": "On or near Parking Area"
-          },
-          "longitude": "0.004481"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137640572,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137643298",
-      "title": "Anti Social Behaviour \u2013 On Or Near Oxted",
-      "description": "Anti Social Behaviour reported on On Or Near Oxted. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.257902",
-          "street": {
-            "id": 2013164,
-            "name": "On or near Oxted"
-          },
-          "longitude": "-0.004576"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137643298,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137639847",
-      "title": "Anti Social Behaviour \u2013 On Or Near St Clair Close",
-      "description": "Anti Social Behaviour reported on On Or Near St Clair Close. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.250361",
-          "street": {
-            "id": 2013049,
-            "name": "On or near St Clair Close"
-          },
-          "longitude": "-0.016968"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137639847,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137638683",
-      "title": "Anti Social Behaviour \u2013 On Or Near High Street",
-      "description": "Anti Social Behaviour reported on On Or Near High Street. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.252656",
-          "street": {
-            "id": 2013061,
-            "name": "On or near High Street"
-          },
-          "longitude": "-0.015522"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137638683,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137636711",
-      "title": "Anti Social Behaviour \u2013 On Or Near Parking Area",
-      "description": "Anti Social Behaviour reported on On Or Near Parking Area. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.256811",
-          "street": {
-            "id": 2013167,
-            "name": "On or near Parking Area"
-          },
-          "longitude": "-0.004394"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137636711,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137642874",
-      "title": "Anti Social Behaviour \u2013 On Or Near Parking Area",
-      "description": "Anti Social Behaviour reported on On Or Near Parking Area. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.244357",
-          "street": {
-            "id": 2013226,
-            "name": "On or near Parking Area"
-          },
-          "longitude": "0.004481"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137642874,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137642873",
-      "title": "Anti Social Behaviour \u2013 On Or Near Chalkpit Lane",
-      "description": "Anti Social Behaviour reported on On Or Near Chalkpit Lane. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.268066",
-          "street": {
-            "id": 2013039,
-            "name": "On or near Chalkpit Lane"
-          },
-          "longitude": "-0.016865"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137642873,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137636219",
-      "title": "Anti Social Behaviour \u2013 On Or Near Memorial Close",
-      "description": "Anti Social Behaviour reported on On Or Near Memorial Close. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.264528",
-          "street": {
-            "id": 2013106,
-            "name": "On or near Memorial Close"
-          },
-          "longitude": "-0.010825"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137636219,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137642120",
-      "title": "Anti Social Behaviour \u2013 On Or Near High Street",
-      "description": "Anti Social Behaviour reported on On Or Near High Street. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.252656",
-          "street": {
-            "id": 2013061,
-            "name": "On or near High Street"
-          },
-          "longitude": "-0.015522"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137642120,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137642052",
-      "title": "Anti Social Behaviour \u2013 On Or Near Parking Area",
-      "description": "Anti Social Behaviour reported on On Or Near Parking Area. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.257972",
-          "street": {
-            "id": 2013178,
-            "name": "On or near Parking Area"
-          },
-          "longitude": "-0.001291"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137642052,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137636788",
-      "title": "Anti Social Behaviour \u2013 On Or Near Oxted",
-      "description": "Anti Social Behaviour reported on On Or Near Oxted. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.257902",
-          "street": {
-            "id": 2013164,
-            "name": "On or near Oxted"
-          },
-          "longitude": "-0.004576"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137636788,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137637449",
-      "title": "Anti Social Behaviour \u2013 On Or Near Parking Area",
-      "description": "Anti Social Behaviour reported on On Or Near Parking Area. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.256811",
-          "street": {
-            "id": 2013167,
-            "name": "On or near Parking Area"
-          },
-          "longitude": "-0.004394"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137637449,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137641076",
-      "title": "Anti Social Behaviour \u2013 On Or Near Water Lane",
-      "description": "Anti Social Behaviour reported on On Or Near Water Lane. Status: under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "anti-social-behaviour",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.265155",
-          "street": {
-            "id": 2013225,
-            "name": "On or near Water Lane"
-          },
-          "longitude": "0.008840"
-        },
-        "context": "",
-        "outcome_status": null,
-        "persistent_id": "",
-        "id": 137641076,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137637517",
+      "id": "138009337",
       "title": "Anti Social Behaviour \u2013 On Or Near Station Approach",
       "description": "Anti Social Behaviour reported on On Or Near Station Approach. Status: under investigation.",
-      "date": "2026-09",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
@@ -445,16 +81,16 @@
         "context": "",
         "outcome_status": null,
         "persistent_id": "",
-        "id": 137637517,
+        "id": 138009337,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137637996",
-      "title": "Anti Social Behaviour \u2013 On Or Near Titsey Road",
-      "description": "Anti Social Behaviour reported on On Or Near Titsey Road. Status: under investigation.",
-      "date": "2026-09",
+      "id": "138009314",
+      "title": "Anti Social Behaviour \u2013 On Or Near Wolfs Hill",
+      "description": "Anti Social Behaviour reported on On Or Near Wolfs Hill. Status: under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
@@ -463,32 +99,215 @@
         "category": "anti-social-behaviour",
         "location_type": "Force",
         "location": {
-          "latitude": "51.262996",
+          "latitude": "51.250338",
           "street": {
-            "id": 2013266,
-            "name": "On or near Titsey Road"
+            "id": 2013265,
+            "name": "On or near Wolfs Hill"
           },
-          "longitude": "0.012516"
+          "longitude": "0.009670"
         },
         "context": "",
         "outcome_status": null,
         "persistent_id": "",
-        "id": 137637996,
+        "id": 138009314,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137638520",
-      "title": "Burglary \u2013 On Or Near Godstone Road",
-      "description": "Burglary reported on On Or Near Godstone Road. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
+      "id": "138004889",
+      "title": "Anti Social Behaviour \u2013 On Or Near St Mary'S Close",
+      "description": "Anti Social Behaviour reported on On Or Near St Mary'S Close. Status: under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "anti-social-behaviour",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258786",
+          "street": {
+            "id": 2013134,
+            "name": "On or near St Mary's Close"
+          },
+          "longitude": "-0.007390"
+        },
+        "context": "",
+        "outcome_status": null,
+        "persistent_id": "",
+        "id": 138004889,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138006033",
+      "title": "Burglary \u2013 On Or Near Greenacres",
+      "description": "Burglary reported on On Or Near Greenacres. Status: Investigation complete; no suspect identified.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
       "summary": "",
       "data": {
         "category": "burglary",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.264882",
+          "street": {
+            "id": 2013142,
+            "name": "On or near Greenacres"
+          },
+          "longitude": "-0.006252"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Investigation complete; no suspect identified",
+          "date": "2026-10"
+        },
+        "persistent_id": "41ae5678a741260b989ab75d2ffaca733e333cdc3a8006d6a10e6664d9c88f2e",
+        "id": 138006033,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138005028",
+      "title": "Burglary \u2013 On Or Near Neb Lane",
+      "description": "Burglary reported on On Or Near Neb Lane. Status: Investigation complete; no suspect identified.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "burglary",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.248950",
+          "street": {
+            "id": 2013035,
+            "name": "On or near Neb Lane"
+          },
+          "longitude": "-0.016484"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Investigation complete; no suspect identified",
+          "date": "2026-10"
+        },
+        "persistent_id": "b10a2631dac525147816980f8b0cb011dc0a9cd8db59436b0aef316f7bfecfec",
+        "id": 138005028,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138009432",
+      "title": "Criminal Damage Arson \u2013 On Or Near Barrow Green Road",
+      "description": "Criminal Damage Arson reported on On Or Near Barrow Green Road. Status: Investigation complete; no suspect identified.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "criminal-damage-arson",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258331",
+          "street": {
+            "id": 2013006,
+            "name": "On or near Barrow Green Road"
+          },
+          "longitude": "-0.022430"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Investigation complete; no suspect identified",
+          "date": "2026-10"
+        },
+        "persistent_id": "1e9631fe3d9744fd59786bbcc0c5387e29b48782bc82c000430dec6a6f937d7e",
+        "id": 138009432,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138004254",
+      "title": "Criminal Damage Arson \u2013 On Or Near Tanhouse Road",
+      "description": "Criminal Damage Arson reported on On Or Near Tanhouse Road. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "criminal-damage-arson",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.244192",
+          "street": {
+            "id": 2013120,
+            "name": "On or near Tanhouse Road"
+          },
+          "longitude": "-0.007476"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "fc6d0d6f9731f49da899e4a6c0f644a01e34d769b9c28798a79accec44daf9b3",
+        "id": 138004254,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138009688",
+      "title": "Other Theft \u2013 On Or Near Station Approach",
+      "description": "Other Theft reported on On Or Near Station Approach. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "other-theft",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258469",
+          "street": {
+            "id": 2013158,
+            "name": "On or near Station Approach"
+          },
+          "longitude": "-0.005626"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "d8ac985b11c5bcc7229cad4d6979ff40e810ca28b5de5441cd53ffd786fafe9f",
+        "id": 138009688,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138009114",
+      "title": "Other Theft \u2013 On Or Near Godstone Road",
+      "description": "Other Theft reported on On Or Near Godstone Road. Status: Investigation complete; no suspect identified.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "other-theft",
         "location_type": "Force",
         "location": {
           "latitude": "51.250941",
@@ -501,242 +320,521 @@
         "context": "",
         "outcome_status": {
           "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
+          "date": "2026-10"
         },
-        "persistent_id": "c351f0286c32d19beb06737380e9bfe99c710fc062da549282a2cf03763b70d1",
-        "id": 137638520,
+        "persistent_id": "f83b147e8532e18aef3a9abf77f28e04d80ea384dc472ae04c18a5bad308c83e",
+        "id": 138009114,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137640413",
-      "title": "Burglary \u2013 On Or Near Peter Avenue",
-      "description": "Burglary reported on On Or Near Peter Avenue. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
+      "id": "138006254",
+      "title": "Shoplifting \u2013 On Or Near Supermarket",
+      "description": "Shoplifting reported on On Or Near Supermarket. Status: Under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
       "summary": "",
       "data": {
-        "category": "burglary",
+        "category": "shoplifting",
         "location_type": "Force",
         "location": {
-          "latitude": "51.255913",
+          "latitude": "51.256046",
           "street": {
-            "id": 2013080,
-            "name": "On or near Peter Avenue"
+            "id": 2013165,
+            "name": "On or near Supermarket"
           },
-          "longitude": "-0.012401"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
-        },
-        "persistent_id": "6e262e20a8b2af8e08827eb91215cdbc5bbde850d34a0bd64b22e228ac125e29",
-        "id": 137640413,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137636006",
-      "title": "Burglary \u2013 On Or Near Memorial Close",
-      "description": "Burglary reported on On Or Near Memorial Close. Status: Unable to prosecute suspect.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "burglary",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.264528",
-          "street": {
-            "id": 2013106,
-            "name": "On or near Memorial Close"
-          },
-          "longitude": "-0.010825"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Unable to prosecute suspect",
-          "date": "2026-09"
-        },
-        "persistent_id": "64dcc1723dec94cd814161f44908114ebd3fe161932534ac8ba4417009564ba6",
-        "id": 137636006,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137641286",
-      "title": "Criminal Damage Arson \u2013 On Or Near West Hill",
-      "description": "Criminal Damage Arson reported on On Or Near West Hill. Status: Under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "criminal-damage-arson",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.253861",
-          "street": {
-            "id": 2013100,
-            "name": "On or near West Hill"
-          },
-          "longitude": "-0.010182"
+          "longitude": "-0.004341"
         },
         "context": "",
         "outcome_status": {
           "category": "Under investigation",
-          "date": "2026-09"
+          "date": "2026-10"
         },
-        "persistent_id": "279923632f1ae6169f88e02c7c806d022bea58ef31026895e0c09191e2d2e170",
-        "id": 137641286,
+        "persistent_id": "de28670e3c9aa8b23c6fe6a9cadcdf5e566956a53fc20d2c4618096f6d90cba6",
+        "id": 138006254,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137637391",
-      "title": "Criminal Damage Arson \u2013 On Or Near Springfield",
-      "description": "Criminal Damage Arson reported on On Or Near Springfield. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
+      "id": "138006502",
+      "title": "Shoplifting \u2013 On Or Near Amy Road",
+      "description": "Shoplifting reported on On Or Near Amy Road. Status: Under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
       "summary": "",
       "data": {
-        "category": "criminal-damage-arson",
+        "category": "shoplifting",
         "location_type": "Force",
         "location": {
-          "latitude": "51.251062",
+          "latitude": "51.258439",
           "street": {
-            "id": 2013071,
-            "name": "On or near Springfield"
+            "id": 2013175,
+            "name": "On or near Amy Road"
           },
-          "longitude": "-0.014301"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
-        },
-        "persistent_id": "91e2ea93e8b443126f1a95fff72fdcc1fd0b6209f2046cd00f5a0b000798c0ce",
-        "id": 137637391,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137637901",
-      "title": "Criminal Damage Arson \u2013 On Or Near Alexander Place",
-      "description": "Criminal Damage Arson reported on On Or Near Alexander Place. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "criminal-damage-arson",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.260288",
-          "street": {
-            "id": 2013138,
-            "name": "On or near Alexander Place"
-          },
-          "longitude": "-0.006852"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
-        },
-        "persistent_id": "8c62bc1ebbdb2e7cb5998f49b159c626e8237a4d7018395c23dbd68f0f21270c",
-        "id": 137637901,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137640347",
-      "title": "Drugs \u2013 On Or Near Rockfield Road",
-      "description": "Drugs reported on On Or Near Rockfield Road. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "drugs",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.251433",
-          "street": {
-            "id": 2013190,
-            "name": "On or near Rockfield Road"
-          },
-          "longitude": "0.001406"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
-        },
-        "persistent_id": "df1176d4080e1110fb3d07f7a92249dabf63529ab4cf5982776234511a077074",
-        "id": 137640347,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137636806",
-      "title": "Drugs \u2013 On Or Near Memorial Close",
-      "description": "Drugs reported on On Or Near Memorial Close. Status: Under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "drugs",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.264528",
-          "street": {
-            "id": 2013106,
-            "name": "On or near Memorial Close"
-          },
-          "longitude": "-0.010825"
+          "longitude": "-0.002861"
         },
         "context": "",
         "outcome_status": {
           "category": "Under investigation",
-          "date": "2026-09"
+          "date": "2026-10"
         },
-        "persistent_id": "e7ace26070f4cdcaa93b6464ee6c9ef66d29f37be6851776cdd081e2270b6f38",
-        "id": 137636806,
+        "persistent_id": "8265235a2a3bba7812d84431ab48c1bd1fc6ca607171b2220ebc56e934a9fa99",
+        "id": 138006502,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137643165",
-      "title": "Drugs \u2013 On Or Near Greenacres",
-      "description": "Drugs reported on On Or Near Greenacres. Status: Under investigation.",
-      "date": "2026-09",
+      "id": "138006504",
+      "title": "Shoplifting \u2013 On Or Near Amy Road",
+      "description": "Shoplifting reported on On Or Near Amy Road. Status: Under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
       "summary": "",
       "data": {
-        "category": "drugs",
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258439",
+          "street": {
+            "id": 2013175,
+            "name": "On or near Amy Road"
+          },
+          "longitude": "-0.002861"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "1387b096b282e84dfd5447d2f1e68d6bd70d024b555b6da596832c76ead95543",
+        "id": 138006504,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138006924",
+      "title": "Shoplifting \u2013 On Or Near Station Road East",
+      "description": "Shoplifting reported on On Or Near Station Road East. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.257830",
+          "street": {
+            "id": 2013171,
+            "name": "On or near Station Road East"
+          },
+          "longitude": "-0.002959"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "ae68790b48f011ab44bd969e2ec9d76e0265cd8b100e0b4fdfe46ea6cdf78cb2",
+        "id": 138006924,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138007002",
+      "title": "Shoplifting \u2013 On Or Near Station Road East",
+      "description": "Shoplifting reported on On Or Near Station Road East. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.257830",
+          "street": {
+            "id": 2013171,
+            "name": "On or near Station Road East"
+          },
+          "longitude": "-0.002959"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "1cab2edccb58bd8142fcb19ff1a5726d969cd51512d5a04cdde7ca49ab81d80f",
+        "id": 138007002,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138007665",
+      "title": "Shoplifting \u2013 On Or Near Supermarket",
+      "description": "Shoplifting reported on On Or Near Supermarket. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.256046",
+          "street": {
+            "id": 2013165,
+            "name": "On or near Supermarket"
+          },
+          "longitude": "-0.004341"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "f64868b5157d787e37d8cbcaf0fd0982e8db2dac25e2b9606a314e0405a66650",
+        "id": 138007665,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138007818",
+      "title": "Shoplifting \u2013 On Or Near Station Approach",
+      "description": "Shoplifting reported on On Or Near Station Approach. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258469",
+          "street": {
+            "id": 2013158,
+            "name": "On or near Station Approach"
+          },
+          "longitude": "-0.005626"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "13aefede1ea63549911f530fabfa0fd9f9fa6fc4db3836486f21fef425fb781b",
+        "id": 138007818,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138011747",
+      "title": "Shoplifting \u2013 On Or Near Supermarket",
+      "description": "Shoplifting reported on On Or Near Supermarket. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.256046",
+          "street": {
+            "id": 2013165,
+            "name": "On or near Supermarket"
+          },
+          "longitude": "-0.004341"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "057b23304f31fb328f1aaa602f55388c446b3f2195924a1073e551b6383b22f8",
+        "id": 138011747,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138006136",
+      "title": "Shoplifting \u2013 On Or Near Station Road East",
+      "description": "Shoplifting reported on On Or Near Station Road East. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.257830",
+          "street": {
+            "id": 2013171,
+            "name": "On or near Station Road East"
+          },
+          "longitude": "-0.002959"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "d87235abd654688b15e8c3601b530afe6aac7ba28bafa909284b5093abfb4075",
+        "id": 138006136,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138009617",
+      "title": "Shoplifting \u2013 On Or Near Station Approach",
+      "description": "Shoplifting reported on On Or Near Station Approach. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258469",
+          "street": {
+            "id": 2013158,
+            "name": "On or near Station Approach"
+          },
+          "longitude": "-0.005626"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "dba9669b8cc11b34796e0e2b5f58e01e622012b507a23f7b2a21ad9c6e32a92c",
+        "id": 138009617,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138007501",
+      "title": "Shoplifting \u2013 On Or Near Supermarket",
+      "description": "Shoplifting reported on On Or Near Supermarket. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.256046",
+          "street": {
+            "id": 2013165,
+            "name": "On or near Supermarket"
+          },
+          "longitude": "-0.004341"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "483dd9bb2d143b894d1144ee881593e37e4753c71c2d66ee054ec96baba80b73",
+        "id": 138007501,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138009815",
+      "title": "Shoplifting \u2013 On Or Near Amy Road",
+      "description": "Shoplifting reported on On Or Near Amy Road. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258439",
+          "street": {
+            "id": 2013175,
+            "name": "On or near Amy Road"
+          },
+          "longitude": "-0.002861"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "51a34a591aaf8791566531bc1a6e0925ffaf37526f371f8d3ad98ffa601c1cfe",
+        "id": 138009815,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138010209",
+      "title": "Shoplifting \u2013 On Or Near Amy Road",
+      "description": "Shoplifting reported on On Or Near Amy Road. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.258439",
+          "street": {
+            "id": 2013175,
+            "name": "On or near Amy Road"
+          },
+          "longitude": "-0.002861"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "765ee4daab7405aeda6a37b8782ae1eb91b6d72396638c87a82e0a70e33defa6",
+        "id": 138010209,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138011524",
+      "title": "Shoplifting \u2013 On Or Near Supermarket",
+      "description": "Shoplifting reported on On Or Near Supermarket. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "shoplifting",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.256046",
+          "street": {
+            "id": 2013165,
+            "name": "On or near Supermarket"
+          },
+          "longitude": "-0.004341"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "e25c7285230dc8517b5618f0adcb1cd24627fe72ef19713fbbb7a529c10469b8",
+        "id": 138011524,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138008665",
+      "title": "Theft From The Person \u2013 On Or Near Sports/Recreation Area",
+      "description": "Theft From The Person reported on On Or Near Sports/Recreation Area. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "theft-from-the-person",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.260096",
+          "street": {
+            "id": 2013283,
+            "name": "On or near Sports/recreation Area"
+          },
+          "longitude": "0.009887"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Under investigation",
+          "date": "2026-10"
+        },
+        "persistent_id": "6d4789a1f411b7e0cd7ffa0995523e86c7e7abd77931fe789c62e185d3b5025a",
+        "id": 138008665,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138009520",
+      "title": "Vehicle Crime \u2013 On Or Near Hazelwood Heights",
+      "description": "Vehicle Crime reported on On Or Near Hazelwood Heights. Status: Investigation complete; no suspect identified.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "vehicle-crime",
+        "location_type": "Force",
+        "location": {
+          "latitude": "51.247138",
+          "street": {
+            "id": 2013269,
+            "name": "On or near Hazelwood Heights"
+          },
+          "longitude": "0.008513"
+        },
+        "context": "",
+        "outcome_status": {
+          "category": "Investigation complete; no suspect identified",
+          "date": "2026-10"
+        },
+        "persistent_id": "7246ffecf6f8a76050c7b2db6b8b257d2ed2de15ed2c53bb009f361cf1700ab6",
+        "id": 138009520,
+        "location_subtype": "",
+        "month": "2026-10"
+      }
+    },
+    {
+      "id": "138004258",
+      "title": "Violent Crime \u2013 On Or Near Greenacres",
+      "description": "Violent Crime reported on On Or Near Greenacres. Status: Under investigation.",
+      "date": "2026-10",
+      "category": "crime",
+      "url": "https://www.police.uk/pu/your-area/surrey-police/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "category": "violent-crime",
         "location_type": "Force",
         "location": {
           "latitude": "51.264882",
@@ -749,136 +847,74 @@
         "context": "",
         "outcome_status": {
           "category": "Under investigation",
-          "date": "2026-09"
+          "date": "2026-10"
         },
-        "persistent_id": "49cbe53433928e357735e6606e9bca90d2a719fe3b8f0ceada518c1108f4ee10",
-        "id": 137643165,
+        "persistent_id": "5fa9f2d9cae8dd19fa015e4ef22994d739678b64f52518e6628ffa96329ccfc2",
+        "id": 138004258,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137640346",
-      "title": "Drugs \u2013 On Or Near High Street",
-      "description": "Drugs reported on On Or Near High Street. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
+      "id": "138007379",
+      "title": "Violent Crime \u2013 On Or Near Neb Lane",
+      "description": "Violent Crime reported on On Or Near Neb Lane. Status: Under investigation.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
       "summary": "",
       "data": {
-        "category": "drugs",
+        "category": "violent-crime",
         "location_type": "Force",
         "location": {
-          "latitude": "51.252656",
+          "latitude": "51.248950",
           "street": {
-            "id": 2013061,
-            "name": "On or near High Street"
+            "id": 2013035,
+            "name": "On or near Neb Lane"
           },
-          "longitude": "-0.015522"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
-        },
-        "persistent_id": "95291d8b724c8c2bd031319fc22b94330f5f4e2a270e039670e62878c94d746a",
-        "id": 137640346,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137642529",
-      "title": "Other Theft \u2013 On Or Near Bluehouse Gardens",
-      "description": "Other Theft reported on On Or Near Bluehouse Gardens. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "other-theft",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.262639",
-          "street": {
-            "id": 2013220,
-            "name": "On or near Bluehouse Gardens"
-          },
-          "longitude": "0.007125"
-        },
-        "context": "",
-        "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
-        },
-        "persistent_id": "3b5c8bc7f4a0333b0222ad193d18e8f5f94bea7fcc7605226f22cf2ddffea4b1",
-        "id": 137642529,
-        "location_subtype": "",
-        "month": "2026-09"
-      }
-    },
-    {
-      "id": "137636442",
-      "title": "Other Theft \u2013 On Or Near New Lodge Drive",
-      "description": "Other Theft reported on On Or Near New Lodge Drive. Status: Under investigation.",
-      "date": "2026-09",
-      "category": "crime",
-      "url": "https://www.police.uk/pu/your-area/surrey-police/",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "category": "other-theft",
-        "location_type": "Force",
-        "location": {
-          "latitude": "51.260167",
-          "street": {
-            "id": 2013185,
-            "name": "On or near New Lodge Drive"
-          },
-          "longitude": "-0.000278"
+          "longitude": "-0.016484"
         },
         "context": "",
         "outcome_status": {
           "category": "Under investigation",
-          "date": "2026-09"
+          "date": "2026-10"
         },
-        "persistent_id": "f6a79b821823e2283ca09728d5baf34f9e5674aecbde0cc70a649b4841cac557",
-        "id": 137636442,
+        "persistent_id": "cdf23d9285fd5c745cc3b67af70bbccc533a4c0481451b2c0018f52f4f3429c4",
+        "id": 138007379,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     },
     {
-      "id": "137642503",
-      "title": "Other Theft \u2013 On Or Near Titsey Road",
-      "description": "Other Theft reported on On Or Near Titsey Road. Status: Investigation complete; no suspect identified.",
-      "date": "2026-09",
+      "id": "138006143",
+      "title": "Violent Crime \u2013 On Or Near Parking Area",
+      "description": "Violent Crime reported on On Or Near Parking Area. Status: Unable to prosecute suspect.",
+      "date": "2026-10",
       "category": "crime",
       "url": "https://www.police.uk/pu/your-area/surrey-police/",
       "headline": "",
       "summary": "",
       "data": {
-        "category": "other-theft",
+        "category": "violent-crime",
         "location_type": "Force",
         "location": {
-          "latitude": "51.262996",
+          "latitude": "51.256811",
           "street": {
-            "id": 2013266,
-            "name": "On or near Titsey Road"
+            "id": 2013167,
+            "name": "On or near Parking Area"
           },
-          "longitude": "0.012516"
+          "longitude": "-0.004394"
         },
         "context": "",
         "outcome_status": {
-          "category": "Investigation complete; no suspect identified",
-          "date": "2026-09"
+          "category": "Unable to prosecute suspect",
+          "date": "2026-10"
         },
-        "persistent_id": "3dd01c911a71270f12c6bbbcb43f873583868127cf5d09b5177ad7826db85674",
-        "id": 137642503,
+        "persistent_id": "625b5248ef2f483ebc356839076a75f7c6295b865b739ee33e48c19daad690ce",
+        "id": 138006143,
         "location_subtype": "",
-        "month": "2026-09"
+        "month": "2026-10"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-07T17:58:21.853979+00:00",
+  "collected_at": "2026-12-08T17:29:26.582761+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -35,6 +35,22 @@
       }
     },
     {
+      "id": "3faf02335193",
+      "title": "2025/342/Cond5: Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
+      "description": "Details pursuant to Condition 5 (Building Recording) of planning permission ref: 2025/342 dated 08/06/2026 (Demolition of the existing public house (Sui Generis) and erection of two three-bedroom and two four-bedroom dwellings (Use Class C3) forming access off Tandridge Lane, with associated parking and hard and soft landscaping)",
+      "date": "2027-01-28",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2025/342/Cond5",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2025/342/Cond5",
+        "address": "Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
       "id": "4a9a6cebe27b",
       "title": "2025/342/Cond4: Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
       "description": "Details pursuant to Condition 3 (Construction Method Statement) and 6 (Implementation arrangements) of planning permission ref: 2025/342 dated 08/06/2026 (Demolition of the existing public house (Sui Generis) and erection of two three-bedroom and two four-bedroom dwellings (Use Class C3) forming access off Tandridge Lane, with associated parking and hard and soft landscaping)",
@@ -46,6 +62,22 @@
       "data": {
         "reference": "2025/342/Cond4",
         "address": "Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "25e1b4431f6c",
+      "title": "2026/1520/TPO: Millbrook, Wilderness Road, Oxted, Surrey, RH8 9HS",
+      "description": "T1: Oak on roundabout crown reduced by up to 4m, to suitable growth points. Residual height of 13m and branch spread of no more than 6m from main stem. \nAsymmetric crown with previous failure. Over extended limbs in a high target area. Pruning to reduce wind loading and risk of failure. Recent tree failure in close proximity has prompted review.",
+      "date": "2027-01-25",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1520/TPO",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1520/TPO",
+        "address": "Millbrook, Wilderness Road, Oxted, Surrey, RH8 9HS",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -147,6 +179,22 @@
       }
     },
     {
+      "id": "372a29d8fefd",
+      "title": "2026/1481/TPO: 5 Hallsland Way, Hurst Green, Oxted, Surrey, RH8 9AL",
+      "description": "T3: Oak on the left-hand side of house - crown reduce back to previous points, removing up to 3m growth. Maintain suitable size for location.",
+      "date": "2027-01-13",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1481/TPO",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1481/TPO",
+        "address": "5 Hallsland Way, Hurst Green, Oxted, Surrey, RH8 9AL",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
       "id": "bd04bf1b3852",
       "title": "2026/1355/TPO: The Evergreens, Uvedale Road, Limpsfield, Oxted, Surrey, RH8 0EN",
       "description": "The trees are T2-T3 on the plan provided in the report on page 2.\n\nWe wish to professionally remove the broken and damaged branches with care that are overhanging the access footpath to our home and drive.",
@@ -195,22 +243,6 @@
       }
     },
     {
-      "id": "6052bacae5e2",
-      "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
-      "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1459/TPO",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1459/TPO",
-        "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
       "id": "9a045089f2fb",
       "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
       "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
@@ -222,6 +254,22 @@
       "data": {
         "reference": "2026/1457/TCA",
         "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "6052bacae5e2",
+      "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
+      "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
+      "date": "2027-01-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1459/TPO",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1459/TPO",
+        "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -270,22 +318,6 @@
       "data": {
         "reference": "2026/1350",
         "address": "Lovelands Cottage, 17 Wolfs Row, Limpsfield, Oxted, Surrey, RH8 0EB",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "6c1abbbc35b9",
-      "title": "2026/1320: 7 Tanhouse Road, Oxted, Surrey, RH8 9PE",
-      "description": "Proposed loft conversion including a rear dormer and three front-facing rooflights. (Certificate of Lawfulness for a proposed use)",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1320",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1320",
-        "address": "7 Tanhouse Road, Oxted, Surrey, RH8 9PE",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -366,38 +398,6 @@
       "data": {
         "reference": "2026/1371",
         "address": "9 Godstone Road, Oxted, Surrey, RH8 9JS",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "b800879bf8ab",
-      "title": "2026/1006/Cond1: Chart Grange, Rockfield Road, Oxted, Surrey, RH8 0HA",
-      "description": "Details pursuant to Condition 4 (Construction Environmental Management Plan (CEMP)) of planning permission ref: 2026/1006 dated 20/10/2026 (New boundary retaining wall and replacement pool house)",
-      "date": "2027-01-01",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1006/Cond1",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1006/Cond1",
-        "address": "Chart Grange, Rockfield Road, Oxted, Surrey, RH8 0HA",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "54101a6a3f99",
-      "title": "2026/1158: Ivan Cottage, West Hill, Oxted, Surrey, RH8 9JD",
-      "description": "Raising of an existing rear catslide roof and alterations to first-floor accommodation, including provision of a raised rear patio/balcony and associated access steps.",
-      "date": "2027-01-01",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1158",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1158",
-        "address": "Ivan Cottage, West Hill, Oxted, Surrey, RH8 9JD",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
