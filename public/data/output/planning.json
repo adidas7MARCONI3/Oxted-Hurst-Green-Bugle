@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-09T19:45:33.639284+00:00",
+  "collected_at": "2026-12-10T21:41:06.216869+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -30,6 +30,22 @@
       "data": {
         "reference": "2026/1424",
         "address": "Beresford Court, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0SL",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "f95aafeaa9e6",
+      "title": "2026/1522: Whitethorne, Chapel Road, Limpsfield, Oxted, Surrey, RH8 0SX",
+      "description": "The erection of a detached dwelling, together with a greenhouse, detached garage, associated outbuildings, landscaping, boundary works and access improvements.",
+      "date": "2027-02-03",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1522",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1522",
+        "address": "Whitethorne, Chapel Road, Limpsfield, Oxted, Surrey, RH8 0SX",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -243,22 +259,6 @@
       }
     },
     {
-      "id": "9a045089f2fb",
-      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1457/TCA",
-        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
       "id": "6052bacae5e2",
       "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
       "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
@@ -270,6 +270,22 @@
       "data": {
         "reference": "2026/1459/TPO",
         "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "9a045089f2fb",
+      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
+      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
+      "date": "2027-01-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1457/TCA",
+        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -339,6 +355,22 @@
       }
     },
     {
+      "id": "ef293b7cd375",
+      "title": "2026/1265: Marylands, West Hill, Oxted, Surrey, RH8 9JB",
+      "description": "Demolition of existing dwelling, erection of replacement dwelling and detached garage with associated works",
+      "date": "2027-01-08",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1265",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1265",
+        "address": "Marylands, West Hill, Oxted, Surrey, RH8 9JB",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
       "id": "a84d39df8f4c",
       "title": "2026/1398: 20 Church Way, Hurst Green, Oxted, Surrey, RH8 9EA",
       "description": "New front porch, new first floor dormer, new ground floor front window, new ground floor rear extension, new two storey rear extension",
@@ -366,38 +398,6 @@
       "data": {
         "reference": "2026/1376",
         "address": "Champions Cottage, Caxton Lane, Limpsfield, Oxted, Surrey, RH8 0TD",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "57b7f9dcfda4",
-      "title": "2026/1370: 9 Godstone Road, Oxted, Surrey, RH8 9JS",
-      "description": "Partial demolition of existing single-storey sunroom and erection of a replacement single-storey extension, incorporating retained external masonry walls",
-      "date": "2027-01-06",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1370",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1370",
-        "address": "9 Godstone Road, Oxted, Surrey, RH8 9JS",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "83ad381f09cc",
-      "title": "2026/1371: 9 Godstone Road, Oxted, Surrey, RH8 9JS",
-      "description": "Partial demolition of existing single-storey sunroom and erection of a replacement single-storey extension, incorporating retained external masonry walls (Listed Building Consent)",
-      "date": "2027-01-05",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1371",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1371",
-        "address": "9 Godstone Road, Oxted, Surrey, RH8 9JS",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
