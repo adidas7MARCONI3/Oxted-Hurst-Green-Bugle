@@ -1,5 +1,141 @@
 {
   "source": "property",
-  "collected_at": "2026-12-17T12:09:08.559395+00:00",
-  "items": []
+  "collected_at": "2026-12-18T11:49:50.120717+00:00",
+  "items": [
+    {
+      "id": "907aa4c9fe32",
+      "title": "Semi-detached, 61 Barrow Green Road \u2014 \u00a3835,000",
+      "description": "A semi-detached property at 61 Barrow Green Road, RH8 0NJ sold for \u00a3835,000 on 2026-10-15.",
+      "date": "2026-10-15",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 835000,
+        "category": "Semi-detached",
+        "postcode": "RH8 0NJ"
+      }
+    },
+    {
+      "id": "e69728f5fccc",
+      "title": "Detached, 25 Hoskins Road \u2014 \u00a3907,000",
+      "description": "A detached property at 25 Hoskins Road, RH8 9HT sold for \u00a3907,000 on 2026-10-15.",
+      "date": "2026-10-15",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 907000,
+        "category": "Detached",
+        "postcode": "RH8 9HT"
+      }
+    },
+    {
+      "id": "a7a93508a29d",
+      "title": "Semi-detached, 55 Greenacres \u2014 \u00a3450,000",
+      "description": "A semi-detached property at 55 Greenacres, RH8 0PA sold for \u00a3450,000 on 2026-10-09.",
+      "date": "2026-10-09",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 450000,
+        "category": "Semi-detached",
+        "postcode": "RH8 0PA"
+      }
+    },
+    {
+      "id": "9d5283d143b9",
+      "title": "Flat, Apartment 20 Beecham House, 2 Eden Place \u2014 \u00a31,205,000",
+      "description": "A flat property at Apartment 20 Beecham House, 2 Eden Place, RH8 0GL sold for \u00a31,205,000 on 2026-10-05.",
+      "date": "2026-10-05",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 1205000,
+        "category": "Flat",
+        "postcode": "RH8 0GL"
+      }
+    },
+    {
+      "id": "24557859dfda",
+      "title": "Detached, 15 Haywain \u2014 \u00a3800,000",
+      "description": "A detached property at 15 Haywain, RH8 9LL sold for \u00a3800,000 on 2026-10-02.",
+      "date": "2026-10-02",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 800000,
+        "category": "Detached",
+        "postcode": "RH8 9LL"
+      }
+    },
+    {
+      "id": "1dfc672a8046",
+      "title": "Terraced, 14 Bay Trees \u2014 \u00a3630,000",
+      "description": "A terraced property at 14 Bay Trees, RH8 0BF sold for \u00a3630,000 on 2026-09-30.",
+      "date": "2026-09-30",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 630000,
+        "category": "Terraced",
+        "postcode": "RH8 0BF"
+      }
+    },
+    {
+      "id": "2da7105b8639",
+      "title": "Semi-detached, 1 Springfield \u2014 \u00a3547,500",
+      "description": "A semi-detached property at 1 Springfield, RH8 9JL sold for \u00a3547,500 on 2026-09-28.",
+      "date": "2026-09-28",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 547500,
+        "category": "Semi-detached",
+        "postcode": "RH8 9JL"
+      }
+    },
+    {
+      "id": "f211a8a82528",
+      "title": "Flat, Flat 6 Oxted Place, 19 Eastlands Way \u2014 \u00a3310,000",
+      "description": "A flat property at Flat 6 Oxted Place, 19 Eastlands Way, RH8 0LP sold for \u00a3310,000 on 2026-09-25.",
+      "date": "2026-09-25",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 310000,
+        "category": "Flat",
+        "postcode": "RH8 0LP"
+      }
+    },
+    {
+      "id": "1dad416bbd7d",
+      "title": "Semi-detached, 55 Westlands Way \u2014 \u00a3600,000",
+      "description": "A semi-detached property at 55 Westlands Way, RH8 0NB sold for \u00a3600,000 on 2026-09-24.",
+      "date": "2026-09-24",
+      "category": "property",
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "amount": 600000,
+        "category": "Semi-detached",
+        "postcode": "RH8 0NB"
+      }
+    }
+  ]
 }
