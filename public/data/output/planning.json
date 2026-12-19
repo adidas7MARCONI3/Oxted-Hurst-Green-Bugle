@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-18T11:49:08.825828+00:00",
+  "collected_at": "2026-12-19T11:16:24.657595+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -14,6 +14,22 @@
       "data": {
         "reference": "2026/1364",
         "address": "Highstead, Pastens Road, Limpsfield, Oxted, Surrey, RH8 0RE",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "2953d59d3883",
+      "title": "2026/1497: Highworth, 1 Sylvan Close, Limpsfield, Oxted, Surrey, RH8 0DX",
+      "description": "Lawful Development Certificate (proposed) Solar panels on South West roof",
+      "date": "2027-02-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1497",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1497",
+        "address": "Highworth, 1 Sylvan Close, Limpsfield, Oxted, Surrey, RH8 0DX",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -78,6 +94,22 @@
       "data": {
         "reference": "2026/1522",
         "address": "Whitethorne, Chapel Road, Limpsfield, Oxted, Surrey, RH8 0SX",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "ec59427f9049",
+      "title": "2026/1306: 20 Detillens Lane, Limpsfield, Oxted, Surrey, RH8 0DJ",
+      "description": "Erection of a part single storey rear infill extension and first floor extension over existing ground floor element.",
+      "date": "2027-01-29",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1306",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1306",
+        "address": "20 Detillens Lane, Limpsfield, Oxted, Surrey, RH8 0DJ",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -366,38 +398,6 @@
       "data": {
         "reference": "2024/1240/Cond2",
         "address": "4 Wynnstow Park, Oxted, Surrey, RH8 9DR",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "4ac1991c9721",
-      "title": "2026/1425: Woodlands, Caxton Lane, Limpsfield, Oxted, Surrey, RH8 0TD",
-      "description": "Demolition of existing greenhouses and construction of a single-storey rear extension in their place, together with construction of a single-storey side extension, conversion of the integral garage, a new first-floor roof extension for an en suite, and new/replacement timber cladding.",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1425",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1425",
-        "address": "Woodlands, Caxton Lane, Limpsfield, Oxted, Surrey, RH8 0TD",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "7d3afb988ede",
-      "title": "2026/1350: Lovelands Cottage, 17 Wolfs Row, Limpsfield, Oxted, Surrey, RH8 0EB",
-      "description": "Installation of solar panels on the roof of the dwelling - Certificate of Lawfulness (Proposed)",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1350",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1350",
-        "address": "Lovelands Cottage, 17 Wolfs Row, Limpsfield, Oxted, Surrey, RH8 0EB",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
