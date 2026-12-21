@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-20T11:25:56.789281+00:00",
+  "collected_at": "2026-12-21T13:53:22.738109+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -62,6 +62,22 @@
       "data": {
         "reference": "2026/1424",
         "address": "Beresford Court, Westerham Road, Limpsfield, Oxted, Surrey, RH8 0SL",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "03441bb461a1",
+      "title": "2026/1378: Crabbett Wood Stud, Itchingwood Common Road, Limpsfield, Oxted, Surrey, RH8 0RJ",
+      "description": "Erection of rural worker\u2019s dwelling",
+      "date": "2027-02-08",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1378",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1378",
+        "address": "Crabbett Wood Stud, Itchingwood Common Road, Limpsfield, Oxted, Surrey, RH8 0RJ",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -355,22 +371,6 @@
       }
     },
     {
-      "id": "9a045089f2fb",
-      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1457/TCA",
-        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
       "id": "6052bacae5e2",
       "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
       "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
@@ -387,17 +387,17 @@
       }
     },
     {
-      "id": "70eb0bf62d58",
-      "title": "2024/1240/Cond2: 4 Wynnstow Park, Oxted, Surrey, RH8 9DR",
-      "description": "Details pursuant to Condition 3 (detailed tree protection plan and detailed arboricultural method statement) and 4 (method statement for the demolition and/or construction) of planning permission ref: 2024/1240 dated 30/01/2025 (Demolition of existing single storey garage and utility room to side. Erection of two storey side/rear extension, lower ground garage, two storey front extension and chang",
+      "id": "9a045089f2fb",
+      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
+      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
       "date": "2027-01-11",
       "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2024/1240/Cond2",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
       "headline": "",
       "summary": "",
       "data": {
-        "reference": "2024/1240/Cond2",
-        "address": "4 Wynnstow Park, Oxted, Surrey, RH8 9DR",
+        "reference": "2026/1457/TCA",
+        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }

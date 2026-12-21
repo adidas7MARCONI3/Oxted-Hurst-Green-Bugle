@@ -1,12 +1,12 @@
 {
   "source": "environment",
-  "collected_at": "2026-12-20T11:26:19.576413+00:00",
+  "collected_at": "2026-12-21T13:53:31.311679+00:00",
   "items": [
     {
       "id": "31b77eadb4dd",
       "title": "Flood Notice \u2014 Unknown area",
       "description": "Upper River Medway",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "flood",
       "url": "River Medway",
       "headline": "",
@@ -37,56 +37,12 @@
           },
           "floodAreaID": "064WAF321",
           "isTidal": false,
-          "message": "The flood alert for the Upper River Medway remains in force. Following overnight rainfall, river levels remain high. Further rain is anticipated throughout the day, but we do not expect river levels to rise significantly. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 5:00PM on Sunday 20 December or as the situation changes.\n",
+          "message": "The flood alert for the Upper River Medway remains in force. River levels are falling following rainfall over the weekend. However, further rain is expected this afternoon into the early evening, and river levels are expected to rise again. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 6:00pm on Monday 21 December, or as the situation changes.\n",
           "severity": "Flood alert",
           "severityLevel": 3,
-          "timeMessageChanged": "2026-12-20T09:14:00",
-          "timeRaised": "2026-12-20T09:14:19",
+          "timeMessageChanged": "2026-12-21T10:01:00",
+          "timeRaised": "2026-12-21T10:01:42",
           "timeSeverityChanged": "2026-12-19T15:36:00"
-        }
-      }
-    },
-    {
-      "id": "433746ba56e1",
-      "title": "Flood Notice \u2014 Unknown area",
-      "description": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
-      "date": "2026-12-20",
-      "category": "flood",
-      "url": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "severity": "Warning no longer in force",
-        "raw": {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF32UpprMole",
-          "description": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
-          "eaAreaName": "Kent, South London and East Sussex",
-          "eaRegionName": "No longer used",
-          "floodArea": {
-            "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32UpprMole",
-            "county": "Surrey, West Sussex",
-            "envelope": {
-              "lowerCorner": {
-                "lx": 521370,
-                "ly": 132465
-              },
-              "upperCorner": {
-                "ux": 532721,
-                "uy": 145762
-              }
-            },
-            "notation": "064WAF32UpprMole",
-            "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32UpprMole/polygon",
-            "riverOrSea": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream"
-          },
-          "floodAreaID": "064WAF32UpprMole",
-          "isTidal": false,
-          "message": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected. The river level on the mole peaked at 3:30am. Further rainfall is expected in the next 24 hours but this is not expected to cause further flooding.\nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
-          "severity": "Warning no longer in force",
-          "severityLevel": 4,
-          "timeMessageChanged": "2026-12-20T08:52:00",
-          "timeRaised": "2026-12-20T08:52:17",
-          "timeSeverityChanged": "2026-12-20T08:52:00"
         }
       }
     },
@@ -94,7 +50,7 @@
       "id": "6e8a500d9922",
       "title": "Flood Notice \u2014 Unknown area",
       "description": "Rivers Eden and Eden Brook",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "flood",
       "url": "Eden, Eden Brook",
       "headline": "",
@@ -125,11 +81,11 @@
           },
           "floodAreaID": "064WAF324",
           "isTidal": false,
-          "message": "Rising river levels this morning may lead to flooding.\nFlooding is possible from the morning of Sunday 20 December and throughout the day\nLocations most affected will be low lying land and roads close to rivers, particularly on and around Water Lane and Haxted Road.\nWe are closely monitoring the situation \nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 6:00PM on Sunday 20 December or as the situation changes.\n",
+          "message": "The flood alert for the Rivers Eden and Eden Brook remains in force. River levels are falling following rainfall over the weekend. However, further rain is expected this afternoon into the early evening, and river levels are expected to rise again. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 6:00pm on Monday 21 December, or as the situation changes.\n",
           "severity": "Flood alert",
           "severityLevel": 3,
-          "timeMessageChanged": "2026-12-20T08:30:00",
-          "timeRaised": "2026-12-20T08:30:39",
+          "timeMessageChanged": "2026-12-21T10:22:00",
+          "timeRaised": "2026-12-21T10:22:23",
           "timeSeverityChanged": "2026-12-20T08:30:00"
         }
       }
