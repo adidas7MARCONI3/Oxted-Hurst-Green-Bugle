@@ -1,18 +1,18 @@
 {
   "source": "environment",
-  "collected_at": "2026-12-21T13:53:31.311679+00:00",
+  "collected_at": "2026-12-22T13:15:19.143294+00:00",
   "items": [
     {
       "id": "31b77eadb4dd",
       "title": "Flood Notice \u2014 Unknown area",
       "description": "Upper River Medway",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "category": "flood",
       "url": "River Medway",
       "headline": "",
       "summary": "",
       "data": {
-        "severity": "Flood alert",
+        "severity": "Warning no longer in force",
         "raw": {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF321",
           "description": "Upper River Medway",
@@ -37,12 +37,12 @@
           },
           "floodAreaID": "064WAF321",
           "isTidal": false,
-          "message": "The flood alert for the Upper River Medway remains in force. River levels are falling following rainfall over the weekend. However, further rain is expected this afternoon into the early evening, and river levels are expected to rise again. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 6:00pm on Monday 21 December, or as the situation changes.\n",
-          "severity": "Flood alert",
-          "severityLevel": 3,
-          "timeMessageChanged": "2026-12-21T10:01:00",
-          "timeRaised": "2026-12-21T10:01:42",
-          "timeSeverityChanged": "2026-12-19T15:36:00"
+          "message": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected. The weather is expected to be largely settled over the next few days.\nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
+          "severity": "Warning no longer in force",
+          "severityLevel": 4,
+          "timeMessageChanged": "2026-12-22T09:18:00",
+          "timeRaised": "2026-12-22T09:18:34",
+          "timeSeverityChanged": "2026-12-22T09:18:00"
         }
       }
     },
@@ -50,13 +50,13 @@
       "id": "6e8a500d9922",
       "title": "Flood Notice \u2014 Unknown area",
       "description": "Rivers Eden and Eden Brook",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "category": "flood",
       "url": "Eden, Eden Brook",
       "headline": "",
       "summary": "",
       "data": {
-        "severity": "Flood alert",
+        "severity": "Warning no longer in force",
         "raw": {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF324",
           "description": "Rivers Eden and Eden Brook",
@@ -81,12 +81,12 @@
           },
           "floodAreaID": "064WAF324",
           "isTidal": false,
-          "message": "The flood alert for the Rivers Eden and Eden Brook remains in force. River levels are falling following rainfall over the weekend. However, further rain is expected this afternoon into the early evening, and river levels are expected to rise again. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 6:00pm on Monday 21 December, or as the situation changes.\n",
-          "severity": "Flood alert",
-          "severityLevel": 3,
-          "timeMessageChanged": "2026-12-21T10:22:00",
-          "timeRaised": "2026-12-21T10:22:23",
-          "timeSeverityChanged": "2026-12-20T08:30:00"
+          "message": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected. The weather is expected to be largely settled over the next few days.\nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
+          "severity": "Warning no longer in force",
+          "severityLevel": 4,
+          "timeMessageChanged": "2026-12-22T09:24:00",
+          "timeRaised": "2026-12-22T09:24:02",
+          "timeSeverityChanged": "2026-12-22T09:24:00"
         }
       }
     }

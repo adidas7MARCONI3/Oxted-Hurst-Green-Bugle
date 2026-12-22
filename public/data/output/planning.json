@@ -1,6 +1,6 @@
 {
   "source": "planning",
-  "collected_at": "2026-12-21T13:53:22.738109+00:00",
+  "collected_at": "2026-12-22T13:15:00.749210+00:00",
   "items": [
     {
       "id": "d2d7ef0015e7",
@@ -19,6 +19,22 @@
       }
     },
     {
+      "id": "580eb047eb76",
+      "title": "2023/353/Cond3: 27a Greenacres, Oxted, Surrey, RH8 0PA",
+      "description": "Details pursuant to Condition 4 (Hard and soft landscaping) and Condition 8 (covered parking and charging of bicycles) of planning permission 2023/353 dated 19/06/2025 (Demolition of existing garage and side extension and erection of 2 storey end terrace dwelling)",
+      "date": "2027-02-11",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2023/353/Cond3",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2023/353/Cond3",
+        "address": "27a Greenacres, Oxted, Surrey, RH8 0PA",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
       "id": "2953d59d3883",
       "title": "2026/1497: Highworth, 1 Sylvan Close, Limpsfield, Oxted, Surrey, RH8 0DX",
       "description": "Lawful Development Certificate (proposed) Solar panels on South West roof",
@@ -30,6 +46,22 @@
       "data": {
         "reference": "2026/1497",
         "address": "Highworth, 1 Sylvan Close, Limpsfield, Oxted, Surrey, RH8 0DX",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
+      "id": "f78fdddc99da",
+      "title": "2026/572/Cond1: Former, 2a Amy Road, Oxted, Surrey, RH8 0PX",
+      "description": "Details pursuant to Condition 4 (hard and soft landscaping) and 7 (cycle facilities) of planning permission ref: 2026/572 dated 03/11/2026 (Demolition of existing buildings and erection of three dwellings, parking & landscaping)",
+      "date": "2027-02-09",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/572/Cond1",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/572/Cond1",
+        "address": "Former, 2a Amy Road, Oxted, Surrey, RH8 0PX",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
@@ -227,6 +259,22 @@
       }
     },
     {
+      "id": "7bd190300ce2",
+      "title": "2026/1329: Bach House, 73 High Street, Oxted, Surrey, RH8 9LN",
+      "description": "Repairs to the render on the frontage & flank wall, including reinstating the heritage guttering (Retrospective)",
+      "date": "2027-01-21",
+      "category": "planning",
+      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1329",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "reference": "2026/1329",
+        "address": "Bach House, 73 High Street, Oxted, Surrey, RH8 9LN",
+        "decision": "Not yet determined",
+        "source": "tandridge_portal"
+      }
+    },
+    {
       "id": "a5d4c9e5502d",
       "title": "2026/1450/TCA: 6 Stanhopes, Limpsfield, Oxted, Surrey, RH8 0TY",
       "description": "Back Garden Behind Rear Fence\nT1 - Lime\nRe-pollard 2 Lime trees back to previous points.\n\nWorks are for general upkeep and maintenance and to maintain at suitable size for the location.\nRe-pollarding to previous points only with no reduction of framework. \nWork would not be detrimental to the trees health, and would be leaving inner growth to assist with recovery.",
@@ -350,54 +398,6 @@
       "data": {
         "reference": "2026/1467",
         "address": "13 Chalkpit Lane, Oxted, Surrey, RH8 0NF",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "d1c9f307cf8d",
-      "title": "2025/342/Cond3: Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
-      "description": "Details pursuant to Condition 14 ( external lighting) of planning permission ref: 2025/342 dated 08/06/2026 (Demolition of the existing public house (Sui Generis) and erection of two three-bedroom and two four-bedroom dwellings (Use Class C3) forming access off Tandridge Lane, with associated parking and hard and soft landscaping, at Brickmakers Arms, Tandridge Lane, Tandridge, Surrey RH8 9NS in a",
-      "date": "2027-01-12",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2025/342/Cond3",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2025/342/Cond3",
-        "address": "Brickmakers Arms, Tandridge Lane, Tandridge, Oxted, Surrey, RH8 9NS",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "6052bacae5e2",
-      "title": "2026/1459/TPO: Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
-      "description": "T1 Oak - Remove \n\n1. The tree works are proposed to stop the influence of the tree(s) on the soil below building foundation level and provide long term stability  7 Paddock Close, Oxted, RH8 0LQ\n\nEstimated costs of repair to the building are \u00a3158,400  if the influence of the tree(s) remain and \u00a3 78,750  if the proposed tree works are allowed to proceed. Granting permission will limit these costs. ",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1459/TPO",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1459/TPO",
-        "address": "Oaklands, Wolfs Hill, Limpsfield, Oxted, Surrey, RH8 0QT",
-        "decision": "Not yet determined",
-        "source": "tandridge_portal"
-      }
-    },
-    {
-      "id": "9a045089f2fb",
-      "title": "2026/1457/TCA: 93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
-      "description": "Full removal of the hedge between 93 and 95 Bluehouse Lane to be replaced with a boundary fence.\nCommon Beech hedge (Fagus sylvatica), Juniper (Juniperus sp.), English yew ( Taxus baccata) Incvludes Forsythia. Stem diameter 80. Height >2m\nHedge is G001 on the location plan",
-      "date": "2027-01-11",
-      "category": "planning",
-      "url": "https://tdcplanningsearch.tandridge.gov.uk/PlanningApplicationDetail.aspx?ref=2026/1457/TCA",
-      "headline": "",
-      "summary": "",
-      "data": {
-        "reference": "2026/1457/TCA",
-        "address": "93 Bluehouse Lane, Limpsfield, Oxted, Surrey, RH8 0DE",
         "decision": "Not yet determined",
         "source": "tandridge_portal"
       }
