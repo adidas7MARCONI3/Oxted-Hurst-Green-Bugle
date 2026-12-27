@@ -1,5 +1,426 @@
 {
   "source": "trains",
-  "collected_at": "2026-12-26T12:11:00.785846+00:00",
-  "items": []
+  "collected_at": "2026-12-27T12:25:20.541193+00:00",
+  "items": [
+    {
+      "id": "3a0ff6afad0f",
+      "title": "Oxted \u2192 London Victoria: 12:29 [On time]",
+      "description": "Southern service from Oxted to London Victoria, scheduled 12:29. Status: On time. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "12:29",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "eef96cfc41a6",
+      "title": "Oxted \u2192 East Grinstead: 12:35 [12:50]",
+      "description": "Southern service from Oxted to East Grinstead, scheduled 12:35. Status: 12:50. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "12:35",
+        "estimated": "12:50",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": true
+      }
+    },
+    {
+      "id": "b5474a573957",
+      "title": "Oxted \u2192 Uckfield: 12:39 [On time]",
+      "description": "Southern service from Oxted to Uckfield, scheduled 12:39. Status: On time. Platform 3.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "12:39",
+        "estimated": "On time",
+        "destination": "Uckfield",
+        "operator": "Southern",
+        "platform": "3",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "33ab8f806bcc",
+      "title": "Oxted \u2192 London Victoria: 12:59 [On time]",
+      "description": "Southern service from Oxted to London Victoria, scheduled 12:59. Status: On time. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "12:59",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "0e739a1eff42",
+      "title": "Oxted \u2192 East Grinstead: 13:02 [On time]",
+      "description": "Southern service from Oxted to East Grinstead, scheduled 13:02. Status: On time. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "13:02",
+        "estimated": "On time",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "f5a3e2b79cb8",
+      "title": "Oxted \u2192 London Victoria: 13:29 [On time]",
+      "description": "Southern service from Oxted to London Victoria, scheduled 13:29. Status: On time. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "13:29",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "74bbf3e380aa",
+      "title": "Oxted \u2192 East Grinstead: 13:35 [On time]",
+      "description": "Southern service from Oxted to East Grinstead, scheduled 13:35. Status: On time. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "13:35",
+        "estimated": "On time",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "466d1721e77a",
+      "title": "Oxted \u2192 Uckfield: 13:39 [On time]",
+      "description": "Southern service from Oxted to Uckfield, scheduled 13:39. Status: On time. Platform 3.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "13:39",
+        "estimated": "On time",
+        "destination": "Uckfield",
+        "operator": "Southern",
+        "platform": "3",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "9dc9139fa6fe",
+      "title": "Oxted \u2192 London Victoria: 13:59 [On time]",
+      "description": "Southern service from Oxted to London Victoria, scheduled 13:59. Status: On time.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "13:59",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "91bbf582118d",
+      "title": "Oxted \u2192 East Grinstead: 14:02 [On time]",
+      "description": "Southern service from Oxted to East Grinstead, scheduled 14:02. Status: On time.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Oxted",
+        "crs": "OXT",
+        "scheduled": "14:02",
+        "estimated": "On time",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "21e21bd54d97",
+      "title": "Hurst Green \u2192 Oxted: 12:17 [12:25]",
+      "description": "Southern service from Hurst Green to Oxted, scheduled 12:17. Status: 12:25. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "12:17",
+        "estimated": "12:25",
+        "destination": "Oxted",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": true
+      }
+    },
+    {
+      "id": "faa3956b844b",
+      "title": "Hurst Green \u2192 London Victoria: 12:26 [On time]",
+      "description": "Southern service from Hurst Green to London Victoria, scheduled 12:26. Status: On time. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "12:26",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "83139266da0f",
+      "title": "Hurst Green \u2192 East Grinstead: 12:38 [12:53]",
+      "description": "Southern service from Hurst Green to East Grinstead, scheduled 12:38. Status: 12:53. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "12:38",
+        "estimated": "12:53",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": true
+      }
+    },
+    {
+      "id": "4e8c2fac8afc",
+      "title": "Hurst Green \u2192 Uckfield: 12:41 [On time]",
+      "description": "Southern service from Hurst Green to Uckfield, scheduled 12:41. Status: On time. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "12:41",
+        "estimated": "On time",
+        "destination": "Uckfield",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "226a60147b35",
+      "title": "Hurst Green \u2192 London Victoria: 12:56 [On time]",
+      "description": "Southern service from Hurst Green to London Victoria, scheduled 12:56. Status: On time. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "12:56",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "6bdbf989c3cf",
+      "title": "Hurst Green \u2192 East Grinstead: 13:05 [On time]",
+      "description": "Southern service from Hurst Green to East Grinstead, scheduled 13:05. Status: On time. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "13:05",
+        "estimated": "On time",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "63d1bfdf1a5c",
+      "title": "Hurst Green \u2192 Oxted: 13:17 [13:23]",
+      "description": "Southern service from Hurst Green to Oxted, scheduled 13:17. Status: 13:23. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "13:17",
+        "estimated": "13:23",
+        "destination": "Oxted",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": true
+      }
+    },
+    {
+      "id": "9276fa8a2809",
+      "title": "Hurst Green \u2192 London Victoria: 13:26 [On time]",
+      "description": "Southern service from Hurst Green to London Victoria, scheduled 13:26. Status: On time. Platform 1.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "13:26",
+        "estimated": "On time",
+        "destination": "London Victoria",
+        "operator": "Southern",
+        "platform": "1",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "4f7c740a0aa7",
+      "title": "Hurst Green \u2192 East Grinstead: 13:38 [On time]",
+      "description": "Southern service from Hurst Green to East Grinstead, scheduled 13:38. Status: On time. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "13:38",
+        "estimated": "On time",
+        "destination": "East Grinstead",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": false
+      }
+    },
+    {
+      "id": "8cedc90f81d7",
+      "title": "Hurst Green \u2192 Uckfield: 13:41 [On time]",
+      "description": "Southern service from Hurst Green to Uckfield, scheduled 13:41. Status: On time. Platform 2.",
+      "date": "2026-12-27",
+      "category": "trains",
+      "url": "https://www.nationalrail.co.uk/",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "station": "Hurst Green",
+        "crs": "HUR",
+        "scheduled": "13:41",
+        "estimated": "On time",
+        "destination": "Uckfield",
+        "operator": "Southern",
+        "platform": "2",
+        "cancelled": false,
+        "disrupted": false
+      }
+    }
+  ]
 }
