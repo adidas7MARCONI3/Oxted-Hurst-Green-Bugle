@@ -1,18 +1,150 @@
 {
   "source": "environment",
-  "collected_at": "2027-01-01T14:14:59.261283+00:00",
+  "collected_at": "2027-01-02T12:50:58.901637+00:00",
   "items": [
+    {
+      "id": "b089203b8d15",
+      "title": "Flood Notice \u2014 Unknown area",
+      "description": "Redhill Brook at Redhill and Salfords Stream at Salfords",
+      "date": "2027-01-02",
+      "category": "flood",
+      "url": "Redhill Brook, Salfords Stream",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "severity": "Warning no longer in force",
+        "raw": {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF32Redhill",
+          "description": "Redhill Brook at Redhill and Salfords Stream at Salfords",
+          "eaAreaName": "Kent, South London and East Sussex",
+          "eaRegionName": "No longer used",
+          "floodArea": {
+            "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32Redhill",
+            "county": "Surrey",
+            "envelope": {
+              "lowerCorner": {
+                "lx": 526268,
+                "ly": 146192
+              },
+              "upperCorner": {
+                "ux": 533681,
+                "uy": 153869
+              }
+            },
+            "notation": "064WAF32Redhill",
+            "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32Redhill/polygon",
+            "riverOrSea": "Redhill Brook, Salfords Stream"
+          },
+          "floodAreaID": "064WAF32Redhill",
+          "isTidal": false,
+          "message": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected.  \nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
+          "severity": "Warning no longer in force",
+          "severityLevel": 4,
+          "timeMessageChanged": "2027-01-02T09:20:00",
+          "timeRaised": "2027-01-02T09:20:08",
+          "timeSeverityChanged": "2027-01-02T09:20:00"
+        }
+      }
+    },
+    {
+      "id": "433746ba56e1",
+      "title": "Flood Notice \u2014 Unknown area",
+      "description": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+      "date": "2027-01-02",
+      "category": "flood",
+      "url": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "severity": "Warning no longer in force",
+        "raw": {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF32UpprMole",
+          "description": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+          "eaAreaName": "Kent, South London and East Sussex",
+          "eaRegionName": "No longer used",
+          "floodArea": {
+            "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32UpprMole",
+            "county": "Surrey, West Sussex",
+            "envelope": {
+              "lowerCorner": {
+                "lx": 521370,
+                "ly": 132465
+              },
+              "upperCorner": {
+                "ux": 532721,
+                "uy": 145762
+              }
+            },
+            "notation": "064WAF32UpprMole",
+            "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32UpprMole/polygon",
+            "riverOrSea": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream"
+          },
+          "floodAreaID": "064WAF32UpprMole",
+          "isTidal": false,
+          "message": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected. \nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
+          "severity": "Warning no longer in force",
+          "severityLevel": 4,
+          "timeMessageChanged": "2027-01-02T09:22:00",
+          "timeRaised": "2027-01-02T09:22:14",
+          "timeSeverityChanged": "2027-01-02T09:22:00"
+        }
+      }
+    },
+    {
+      "id": "6e8a500d9922",
+      "title": "Flood Notice \u2014 Unknown area",
+      "description": "Rivers Eden and Eden Brook",
+      "date": "2027-01-02",
+      "category": "flood",
+      "url": "Eden, Eden Brook",
+      "headline": "",
+      "summary": "",
+      "data": {
+        "severity": "Flood alert",
+        "raw": {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF324",
+          "description": "Rivers Eden and Eden Brook",
+          "eaAreaName": "Kent, South London and East Sussex",
+          "eaRegionName": "No longer used",
+          "floodArea": {
+            "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF324",
+            "county": "Kent, Surrey, West Sussex",
+            "envelope": {
+              "lowerCorner": {
+                "lx": 533934,
+                "ly": 139325
+              },
+              "upperCorner": {
+                "ux": 552809,
+                "uy": 154407
+              }
+            },
+            "notation": "064WAF324",
+            "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF324/polygon",
+            "riverOrSea": "Eden, Eden Brook"
+          },
+          "floodAreaID": "064WAF324",
+          "isTidal": false,
+          "message": "High river levels today may lead to flooding.\nFlooding is possible on Saturday 02 January due to yesterdays heavy rainfall today.\nLocations most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nAvoid using low lying footpaths and any bridges near local watercourses. \nThis message will be updated by 6:00PM on Saturday 02 January or as the situation changes.\n",
+          "severity": "Flood alert",
+          "severityLevel": 3,
+          "timeMessageChanged": "2027-01-02T07:46:00",
+          "timeRaised": "2027-01-02T07:46:17",
+          "timeSeverityChanged": "2027-01-01T16:05:00"
+        }
+      }
+    },
     {
       "id": "43d4d2f59276",
       "title": "Flood Notice \u2014 Unknown area",
       "description": "River Darent from Westerham to Dartford",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "category": "flood",
       "url": "River Darent",
       "headline": "",
       "summary": "",
       "data": {
-        "severity": "Flood alert",
+        "severity": "Warning no longer in force",
         "raw": {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF7Darent",
           "description": "River Darent from Westerham to Dartford",
@@ -37,12 +169,12 @@
           },
           "floodAreaID": "064WAF7Darent",
           "isTidal": false,
-          "message": "Rising river levels today may lead to flooding.\nFlooding is possible on Friday 01 January from approximately 14:00.\nLocations most affected will be low lying land and roads near the River Darent between Otford and Hawley. We expect levels to continue to rise throughout the day and remain high through tonight, with low lying land and roads near the river in the Hawley and Dartford areas potentially experiencing flooding from tomorrow morning, 2nd January.\nWe are closely monitoring the situation and will update this message as required.\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 9:00PM on Friday 01 January or as the situation changes.\n",
-          "severity": "Flood alert",
-          "severityLevel": 3,
-          "timeMessageChanged": "2027-01-01T12:42:00",
-          "timeRaised": "2027-01-01T12:42:09",
-          "timeSeverityChanged": "2027-01-01T12:42:00"
+          "message": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected.  \nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
+          "severity": "Warning no longer in force",
+          "severityLevel": 4,
+          "timeMessageChanged": "2027-01-02T09:18:00",
+          "timeRaised": "2027-01-02T09:18:52",
+          "timeSeverityChanged": "2027-01-02T09:18:00"
         }
       }
     }
